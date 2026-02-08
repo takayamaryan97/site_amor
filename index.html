@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Você, Com Amor</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(160deg, #0a0014, #1f0026, #300030);
+    color: #f5f5f5;
+    text-align: center;
+}
+
+section {
+    padding: 70px 20px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #ff9ecf;
+}
+
+h2 {
+    font-size: 32px;
+    color: #ffb3da;
+}
+
+.caixa {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.08);
+    padding: 40px;
+    border-radius: 25px;
+}
+
+.botao {
+    background: #ff4f9a;
+    color: white;
+    border: none;
+    padding: 16px 36px;
+    margin: 12px;
+    border-radius: 40px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.botao:hover {
+    background: #ff78b5;
+    transform: scale(1.1);
+}
+
+.texto {
+    line-height: 2;
+    font-size: 18px;
+    margin-top: 25px;
+    text-align: justify;
+}
+
+.poema {
+    font-style: italic;
+    line-height: 2.2;
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+.coracao {
+    font-size: 50px;
+    animation: pulsar 1.5s infinite;
+}
+
+@keyframes pulsar {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<section>
+    <h1>Para Você, Que Mora no Meu Coração ❤️</h1>
+    <p>Nem todo amor cabe em palavras…  
+    Mas este site é minha tentativa sincera de te alcançar.</p>
+    <div class="coracao">💖</div>
+</section>
+
+<section class="caixa">
+    <h2>💌 Carta Que Nunca Te Enviei</h2>
+    <div class="texto">
+        Eu pensei muitas vezes em como começar essa carta,  
+        porque quando se fala de você, tudo parece pouco.  
+        Você entrou na minha vida de forma silenciosa,  
+        mas hoje ocupa cada espaço do meu pensamento.
+
+        Amar você não foi uma escolha consciente,  
+        foi um processo natural, como o amanhecer.  
+        Aos poucos, sem perceber, você se tornou abrigo,  
+        tornou-se calma nos dias caóticos  
+        e esperança nos momentos em que tudo parecia vazio.
+
+        Se um dia eu me perder,  
+        sei que é no seu nome que vou me encontrar.
+    </div>
+</section>
+
+<section>
+    <h2>📜 Poemas do Coração</h2>
+
+    <button class="botao" onclick="mostrar('p1')">Poema I</button>
+    <button class="botao" onclick="mostrar('p2')">Poema II</button>
+    <button class="botao" onclick="mostrar('p3')">Poema III</button>
+
+    <div id="p1" class="poema hidden">
+        Amar você é aceitar o infinito,<br>
+        Mesmo sabendo que o tempo é finito.<br>
+        É olhar para o nada e enxergar sentido,<br>
+        É sentir seu nome mesmo no silêncio.
+
+        Você não é apenas alguém que eu amo,<br>
+        Você é parte do que eu sou.<br>
+        E mesmo quando o mundo desaba,<br>
+        É em você que meu coração se constrói de novo.
+    </div>
+
+    <div id="p2" class="poema hidden">
+        Entre bilhões de histórias,<br>
+        A nossa foi escrita sem pressa.<br>
+        Não com tinta, mas com sentimento,<br>
+        Não com promessas vazias,<br>
+        Mas com presença.
+
+        Se amar fosse uma estrada,<br>
+        Eu escolheria me perder nela,<br>
+        Desde que fosse ao seu lado.
+    </div>
+
+    <div id="p3" class="poema hidden">
+        Você é o detalhe que muda tudo,<br>
+        O sorriso que desfaz o medo,<br>
+        A paz que mora em meio ao caos.
+
+        Se existir outra vida,<br>
+        Que eu te encontre de novo.<br>
+        E se não existir,<br>
+        Que essa seja suficiente para te amar.
+    </div>
+</section>
+
+<section class="caixa">
+    <h2>💞 Por Que Eu Te Amo?</h2>
+    <button class="botao" onclick="motivo()">Descobrir</button>
+    <p id="resposta" class="texto"></p>
+</section>
+
+<section>
+    <h2>🌙 Promessa Silenciosa</h2>
+    <div class="caixa texto">
+        Prometo ficar quando for difícil,<br>
+        permanecer quando o mundo pedir fuga,<br>
+        e segurar sua mão mesmo quando não souber o caminho.
+
+        Prometo não amar pela metade,<br>
+        não desistir no primeiro medo,<br>
+        e escolher você todos os dias,<br>
+        mesmo nos dias em que tudo parecer pesado.
+    </div>
+</section>
+
+<section class="caixa">
+    <h2>💍 Uma Última Pergunta</h2>
+    <p class="texto">Você aceita continuar sendo o meu lugar seguro?</p>
+    <button class="botao" onclick="sim()">Sim ❤️</button>
+    <button class="botao" onclick="nao()">Não 😢</button>
+    <p id="final" class="texto"></p>
+</section>
+
+<script>
+function mostrar(id) {
+    document.querySelectorAll('.poema').forEach(p => p.classList.add('hidden'));
+    document.getElementById(id).classList.remove('hidden');
+}
+
+function motivo() {
+    const motivos = [
+        "Porque com você eu posso ser exatamente quem eu sou.",
+        "Porque seu sorriso tem o poder de acalmar meu mundo.",
+        "Porque você transforma dias comuns em momentos inesquecíveis.",
+        "Porque meu coração encontrou morada em você."
+    ];
+    document.getElementById("resposta").innerText =
+        motivos[Math.floor(Math.random() * motivos.length)];
+}
+
+function sim() {
+    document.getElementById("final").innerHTML =
+        "💖 Então este amor não é apenas sentimento… é escolha, é permanência, é nós 💖";
+}
+
+function nao() {
+    document.getElementById("final").innerHTML =
+        "Mesmo assim, obrigado por existir. Meu amor continua aqui.";
+}
+</script>
+
+</body>
+</html>
